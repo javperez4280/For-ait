@@ -1,0 +1,29 @@
+{
+  "name": "fortnite",
+  "main": "index.js",
+  "compatibility_date": "2025-06-01",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SALAS",
+        "class_name": "Sala"
+      },
+      {
+        "name": "LOBBY",
+        "class_name": "Lobby"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Sala",
+        "Lobby"
+      ]
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
