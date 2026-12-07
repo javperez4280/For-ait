@@ -153,7 +153,7 @@ export class Sala {
         if (yo.id !== this.anfitrion() || this.jugando) return;
         this.jugando = true;
         this.semilla = (Math.random() * 2147483647) | 0;
-        this.aTodos({ t: 'arrancar', semilla: this.semilla, host: yo.id, jugadores: this.gente() });
+        this.aTodos({ t: 'arrancar', semilla: this.semilla, host: yo.id, jugadores: this.gente(), equipos: !!m.equipos });
         await this.avisarLobby();
         break;
       }
